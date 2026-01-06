@@ -3,6 +3,7 @@ package com.l3.gl.view;
 import javax.swing.*;
 
 public class Ui {
+
     private JFrame frame;
 
     public Ui() {
